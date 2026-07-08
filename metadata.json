@@ -1,0 +1,6 @@
+{
+  "name": "Mix Vapor Tabacaria",
+  "description": "Catálogo inteligente e e-commerce premium com painel de administração e rastreador de preços para Mix Vapor Tabacaria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

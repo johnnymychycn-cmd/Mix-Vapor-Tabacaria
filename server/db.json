@@ -1,0 +1,800 @@
+{
+  "products": [
+    {
+      "id": "ignite-v150",
+      "name": "Ignite V150 / V15000 Disposable Pod (15000 Puffs)",
+      "brand": "Ignite",
+      "category": "Pods descartáveis",
+      "type": "Descartável",
+      "puffs": 15000,
+      "flavors": [
+        "Watermelon Ice",
+        "Blue Razz Ice",
+        "Strawberry Kiwi",
+        "Menthol",
+        "Green Apple Ice",
+        "Icy Mint",
+        "Blueberry Ice",
+        "Peach Raspberry"
+      ],
+      "price": 84.9,
+      "avgPrice": 84.9,
+      "stock": {
+        "Watermelon Ice": 15,
+        "Blue Razz Ice": 12,
+        "Strawberry Kiwi": 7,
+        "Menthol": 20,
+        "Green Apple Ice": 10,
+        "Icy Mint": 18,
+        "Blueberry Ice": 14,
+        "Peach Raspberry": 9
+      },
+      "description": "O Ignite V150 (V15000 Puffs) traz a inovadora tecnologia de bobina dupla e display inteligente que exibe em tempo real o nível da bateria e do líquido restante. Um dispositivo de altíssima performance com o icônico logotipo da Ignite.",
+      "specs": {
+        "Teor de Nicotina": "5% (50mg)",
+        "Capacidade de Líquido": "15 ml",
+        "Bateria": "650mAh recarregável via USB-C",
+        "Ativação": "Automática por indução de sopro"
+      },
+      "image": "/src/assets/images/ignite_v150_official_1782929932709.jpg",
+      "images": [
+        "/src/assets/images/ignite_v150_official_1782929932709.jpg",
+        "/src/assets/images/elfbar_bc5000_1782928269774.jpg",
+        "/src/assets/images/lostmary_os5000_1782928279342.jpg"
+      ],
+      "nicotine": "5% (50mg)",
+      "battery": "650mAh (Recarregável)",
+      "capacity": "15ml",
+      "reviews": [
+        {
+          "id": "r1",
+          "userName": "Marcelo S.",
+          "rating": 5,
+          "comment": "Sabor de melancia maravilhoso, e o mostrador de bateria ajuda muito!",
+          "date": "2026-06-25T14:30:00Z"
+        },
+        {
+          "id": "r2",
+          "userName": "Julia R.",
+          "rating": 5,
+          "comment": "Melhor pod que já usei. Dura muito tempo mesmo.",
+          "date": "2026-06-28T09:15:00Z"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "elfbar-bc5000",
+      "name": "Elf Bar BC5000 / Barra Elgo Disposable Pod (5000 Puffs)",
+      "brand": "Elf Bar",
+      "category": "Pods descartáveis",
+      "type": "Descartável",
+      "puffs": 5000,
+      "flavors": [
+        "Strawberry Kiwi",
+        "Peach Mango Watermelon",
+        "Blue Razz Ice",
+        "Triple Berry Ice",
+        "Sakura Grape",
+        "Watermelon Ice"
+      ],
+      "price": 59.9,
+      "avgPrice": 62.5,
+      "stock": {
+        "Strawberry Kiwi": 10,
+        "Peach Mango Watermelon": 12,
+        "Blue Razz Ice": 15,
+        "Triple Berry Ice": 7,
+        "Sakura Grape": 11,
+        "Watermelon Ice": 14
+      },
+      "description": "O famoso Elf Bar BC5000 (também conhecido no Brasil como Barra Elgo) possui um design ergonômico em formato de caixa com cantos arredondados, cores degradê e a lendária tecnologia de bobina dupla dual-mesh para sabores incrivelmente vivos.",
+      "specs": {
+        "Teor de Nicotina": "5% (50mg)",
+        "Capacidade de Líquido": "13 ml",
+        "Bateria": "650mAh recarregável USB-C",
+        "Resistência": "Dual Mesh Coil"
+      },
+      "image": "/src/assets/images/elfbar_bc5000_1782928269774.jpg",
+      "images": [
+        "/src/assets/images/elfbar_bc5000_1782928269774.jpg",
+        "/src/assets/images/ignite_v150_official_1782929932709.jpg",
+        "/src/assets/images/lostmary_os5000_1782928279342.jpg"
+      ],
+      "nicotine": "5% (50mg)",
+      "battery": "650mAh (Recarregável)",
+      "capacity": "13ml",
+      "reviews": [
+        {
+          "id": "r3",
+          "userName": "Felipe B.",
+          "rating": 4,
+          "comment": "Muito bom, sabor forte e marcante. Entrega rápida em Sinop.",
+          "date": "2026-06-29T18:22:00Z"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "lostmary-os5000",
+      "name": "Lost Mary OS5000 / OSS5000 Disposable Pod (5000 Puffs)",
+      "brand": "Lost Mary",
+      "category": "Pods descartáveis",
+      "type": "Descartável",
+      "puffs": 5000,
+      "flavors": [
+        "Blueberry Ice",
+        "Pineapple Mango",
+        "Cherry Peach Lemonade",
+        "Watermelon Ice",
+        "Blue Cotton Candy",
+        "Strawberry Ice"
+      ],
+      "price": 69.9,
+      "avgPrice": 72,
+      "stock": {
+        "Blueberry Ice": 8,
+        "Pineapple Mango": 11,
+        "Cherry Peach Lemonade": 9,
+        "Watermelon Ice": 14,
+        "Blue Cotton Candy": 7,
+        "Strawberry Ice": 12
+      },
+      "description": "O design texturizado rugoso exclusivo do Lost Mary OS5000 (muitas vezes chamado de Mary Perdida) oferece pegada ergonômica excelente, sabor limpo e indicador LED inteligente de 3 cores para nível de bateria.",
+      "specs": {
+        "Teor de Nicotina": "5% (50mg)",
+        "Capacidade de Líquido": "13 ml",
+        "Bateria": "650mAh USB-C"
+      },
+      "image": "/src/assets/images/lostmary_os5000_1782928279342.jpg",
+      "images": [
+        "/src/assets/images/lostmary_os5000_1782928279342.jpg",
+        "/src/assets/images/oxbar_g8000_1782928289029.jpg",
+        "/src/assets/images/lifepod_eco_1782928306156.jpg"
+      ],
+      "nicotine": "5% (50mg)",
+      "battery": "650mAh",
+      "capacity": "13ml",
+      "reviews": [],
+      "featured": false
+    },
+    {
+      "id": "oxbar-g8000",
+      "name": "Oxbar G8000 Disposable Pod",
+      "brand": "Oxbar",
+      "category": "Pods descartáveis",
+      "type": "Descartável",
+      "puffs": 8000,
+      "flavors": [
+        "Watermelon Slush",
+        "Triple Melon Blast",
+        "Strawberry Lemonade",
+        "Grape Ice",
+        "Peach Blue Razz",
+        "Sakura Grape"
+      ],
+      "price": 74.9,
+      "avgPrice": 78,
+      "stock": {
+        "Watermelon Slush": 14,
+        "Triple Melon Blast": 9,
+        "Strawberry Lemonade": 12,
+        "Grape Ice": 18,
+        "Peach Blue Razz": 8,
+        "Sakura Grape": 10
+      },
+      "description": "O Oxbar G8000 combina estética futurista com revestimento de cristal transparente protetor. Equipado com bobina Mesh Coil de 1.2 ohm de alta performance e cordão estiloso, oferece até 8000 puffs de puro sabor.",
+      "specs": {
+        "Teor de Nicotina": "5% (50mg)",
+        "Capacidade de Líquido": "16 ml",
+        "Bateria": "650mAh recarregável USB-C",
+        "Resistência": "1.2 ohm Mesh Coil"
+      },
+      "image": "/src/assets/images/oxbar_g8000_1782928289029.jpg",
+      "images": [
+        "/src/assets/images/oxbar_g8000_1782928289029.jpg",
+        "/src/assets/images/lostmary_os5000_1782928279342.jpg",
+        "/src/assets/images/lifepod_eco_1782928306156.jpg"
+      ],
+      "nicotine": "5% (50mg)",
+      "battery": "650mAh (Recarregável)",
+      "capacity": "16ml",
+      "reviews": [
+        {
+          "id": "r4",
+          "userName": "Amanda K.",
+          "rating": 5,
+          "comment": "Esse de melancia é incrível, bem gelado!",
+          "date": "2026-06-30T10:05:00Z"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "lifepod-eco",
+      "name": "Life Pod ECO Pod System Recarregável (8000 Puffs)",
+      "brand": "Life Pod",
+      "category": "Pods recarregáveis",
+      "type": "Recarregável",
+      "puffs": 8000,
+      "flavors": [
+        "Uva Ice",
+        "Manga Melancia",
+        "Menta Puff",
+        "Morango Banana",
+        "Melancia Ice",
+        "Blue Razz Ice",
+        "Coca Cola Ice",
+        "Morango Kiwi"
+      ],
+      "price": 99.9,
+      "avgPrice": 105,
+      "stock": {
+        "Uva Ice": 8,
+        "Manga Melancia": 5,
+        "Menta Puff": 10,
+        "Morango Banana": 6,
+        "Melancia Ice": 12,
+        "Blue Razz Ice": 14,
+        "Coca Cola Ice": 9,
+        "Morango Kiwi": 7
+      },
+      "description": "O inovador sistema ecológico Life Pod ECO permite reutilizar a bateria recarregável infinitamente, necessitando substituir apenas os refis descartáveis de sabor de 8000 puffs. Excelente opção econômica e sustentável de alta performance.",
+      "specs": {
+        "Teor de Nicotina": "5% (50mg)",
+        "Capacidade do Refil": "15 ml",
+        "Bateria": "Aparelho ECO 550mAh recarregável via USB-C"
+      },
+      "image": "/src/assets/images/lifepod_eco_1782928306156.jpg",
+      "images": [
+        "/src/assets/images/lifepod_eco_1782928306156.jpg",
+        "/src/assets/images/vaporesso_xros_1782928315545.jpg"
+      ],
+      "nicotine": "5%",
+      "battery": "550mAh",
+      "capacity": "15ml",
+      "reviews": [],
+      "featured": true
+    },
+    {
+      "id": "vaporesso-xros-4",
+      "name": "Vaporesso XROS 4 Pod Kit",
+      "brand": "Vaporesso",
+      "category": "Pods recarregáveis",
+      "type": "Recarregável",
+      "flavors": [
+        "Silver",
+        "Black",
+        "Sunset Glow",
+        "Space Gray"
+      ],
+      "price": 219.9,
+      "avgPrice": 229,
+      "stock": {
+        "Silver": 5,
+        "Black": 8,
+        "Sunset Glow": 3,
+        "Space Gray": 6
+      },
+      "description": "O Vaporesso XROS 4 vem equipado com a inovadora Corex 2.0 Heating Technology, entregando 30% a mais de sabor e vapor prolongando a vida útil da sua resistência XROS.",
+      "specs": {
+        "Bateria": "1000mAh integrada de carregamento rápido 2A",
+        "Controle de Fluxo de Ar": "Sim, ajustável traseiro",
+        "Compatibilidade": "Todos os cartuchos XROS Series",
+        "Modos de Potência": "3 níveis ajustáveis"
+      },
+      "image": "/src/assets/images/vaporesso_xros_1782928315545.jpg",
+      "images": [
+        "/src/assets/images/vaporesso_xros_1782928315545.jpg",
+        "/src/assets/images/voopoo_drag_1782928324513.jpg"
+      ],
+      "battery": "1000mAh",
+      "capacity": "2ml / 3ml",
+      "reviews": [
+        {
+          "id": "r5",
+          "userName": "Ruan T.",
+          "rating": 5,
+          "comment": "Melhor pod recarregável do mercado atualmente. Não vaza nada de juice.",
+          "date": "2026-06-20T11:40:00Z"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "voopoo-drag-s2",
+      "name": "Voopoo Drag S2 Mod Pod Kit",
+      "brand": "Voopoo",
+      "category": "Vapes",
+      "type": "Vape",
+      "flavors": [
+        "Spray Black",
+        "Gray Metal",
+        "Colorful",
+        "Pearl White",
+        "Modern Red",
+        "Sky Blue"
+      ],
+      "price": 319.9,
+      "avgPrice": 329,
+      "stock": {
+        "Spray Black": 4,
+        "Gray Metal": 5,
+        "Colorful": 3,
+        "Pearl White": 2,
+        "Modern Red": 4,
+        "Sky Blue": 3
+      },
+      "description": "O Voopoo Drag S2 Kit redefine o conceito de Mod Pod sub-ohm portátil. Equipado com a revolucionária plataforma de resistências PnP X, oferece fluxo de ar superior ajustável à prova de vazamentos e vida útil da bobina estendida para até 90ml de juice.",
+      "specs": {
+        "Potência Máxima": "60W Inteligente",
+        "Bateria": "2500mAh integrada de alta performance",
+        "Chipset": "Gene.TT 2.0",
+        "Fluxo de Ar": "Entrada de ar superior dupla regulável",
+        "Capacidade": "5.0 ml",
+        "Compatibilidade": "Bobinas Voopoo PnP X Series"
+      },
+      "image": "/src/assets/images/voopoo_drag_1782928324513.jpg",
+      "images": [
+        "/src/assets/images/voopoo_drag_1782928324513.jpg",
+        "/src/assets/images/vaporesso_xros_1782928315545.jpg"
+      ],
+      "battery": "2500mAh",
+      "capacity": "5ml",
+      "reviews": [],
+      "featured": false
+    },
+    {
+      "id": "blvk-eliquid-salt",
+      "name": "BLVK Premium Nic Salt E-liquid 30ml",
+      "brand": "BLVK",
+      "category": "Nic Salt",
+      "type": "Juice",
+      "flavors": [
+        "Spearmint",
+        "Strawberry Ice",
+        "Mango Ice",
+        "Grape Apple Ice",
+        "Lychee Ice",
+        "Peach Ice",
+        "Honeydew Strawberry Ice"
+      ],
+      "price": 49.9,
+      "avgPrice": 52,
+      "stock": {
+        "Spearmint": 12,
+        "Strawberry Ice": 15,
+        "Mango Ice": 10,
+        "Grape Apple Ice": 14,
+        "Lychee Ice": 11,
+        "Peach Ice": 8,
+        "Honeydew Strawberry Ice": 9
+      },
+      "description": "Formulada com sais de nicotina da mais pura qualidade americana, a BLVK Unicorn entrega sabores extremamente limpos, ultra refrescantes e o 'throat hit' ideal para aparelhos pod systems de baixa potência.",
+      "specs": {
+        "Teor de Nicotina": "35mg / 50mg",
+        "Proporção VG/PG": "50/50 de alta absorção",
+        "Volume": "30 ml",
+        "Origem": "Estados Unidos (Premium USA E-Liquid)"
+      },
+      "image": "/src/assets/images/blvk_eliquid_1782928334020.jpg",
+      "images": [
+        "/src/assets/images/blvk_eliquid_1782928334020.jpg"
+      ],
+      "nicotine": "35mg / 50mg",
+      "capacity": "30ml",
+      "reviews": [],
+      "featured": true
+    },
+    {
+      "id": "zomo-freebase-60ml",
+      "name": "Zomo Freebase E-liquid 60ml",
+      "brand": "Zomo",
+      "category": "Juice Freebase",
+      "type": "Juice",
+      "flavors": [
+        "Strawberry Cream",
+        "Watermelon Ice",
+        "Cool Mint",
+        "Melon Blast"
+      ],
+      "price": 34.9,
+      "avgPrice": 37.5,
+      "stock": {
+        "Strawberry Cream": 20,
+        "Watermelon Ice": 25,
+        "Cool Mint": 18,
+        "Melon Blast": 15
+      },
+      "description": "O juice Zomo Freebase oferece nuvens gigantescas de vapor e uma rica fidelidade de sabor que consagrou a Zomo como uma das maiores marcas brasileiras de tabaco e essências.",
+      "specs": {
+        "Teor de Nicotina": "3mg (ideal para vapes e atomizadores sub-ohm)",
+        "Proporção VG/PG": "70/30 para máxima produção de nuvem",
+        "Volume": "60 ml"
+      },
+      "image": "/src/assets/images/zomo_eliquid_1782928344572.jpg",
+      "images": [
+        "/src/assets/images/zomo_eliquid_1782928344572.jpg"
+      ],
+      "nicotine": "3mg",
+      "capacity": "60ml",
+      "reviews": [],
+      "featured": false
+    },
+    {
+      "id": "coil-gtx-vaporesso",
+      "name": "Coil Resistência GTX Vaporesso (Unidade)",
+      "brand": "Vaporesso",
+      "category": "Coils",
+      "type": "Acessório",
+      "flavors": [
+        "0.2 ohm Mesh",
+        "0.3 ohm Mesh",
+        "0.6 ohm Mesh",
+        "0.8 ohm Mesh"
+      ],
+      "price": 25,
+      "avgPrice": 24.5,
+      "stock": {
+        "0.2 ohm Mesh": 30,
+        "0.3 ohm Mesh": 25,
+        "0.6 ohm Mesh": 40,
+        "0.8 ohm Mesh": 50
+      },
+      "description": "Bobinas de reposição GTX Vaporesso originais, fabricadas com algodão de linho antibacteriano e tecido de malha para uma experiência de sabor extremamente pura.",
+      "specs": {
+        "Compatibilidade": "PM80, PM80 SE, GEN NANO, Luxe PM40, Swag PX80 e cartuchos GTX Pod",
+        "Tipo de Aquecimento": "Mesh Coil (Tela de Malha)"
+      },
+      "image": "/src/assets/images/coil_gtx_1782928356289.jpg",
+      "images": [
+        "/src/assets/images/coil_gtx_1782928356289.jpg"
+      ],
+      "resistance": "0.2 / 0.3 / 0.6 / 0.8 ohm",
+      "reviews": [],
+      "featured": false
+    },
+    {
+      "id": "nikbar-double-apple-12000",
+      "name": "Nikbar Double Apple 12000 Puffs",
+      "brand": "Nikbar",
+      "category": "Pods descartáveis",
+      "type": "Descartável",
+      "flavors": [
+        "Double Apple",
+        "Watermelon Ice",
+        "Cool Mint",
+        "Grape Ice"
+      ],
+      "price": 85.00,
+      "avgPrice": 87.50,
+      "minPrice": 79.90,
+      "maxPrice": 95.00,
+      "stock": {
+        "Double Apple": 15,
+        "Watermelon Ice": 20,
+        "Cool Mint": 10,
+        "Grape Ice": 12
+      },
+      "description": "O novo Nikbar 12000 Puffs traz a famosa qualidade Nikbar em um design extremamente duradouro, com tela digital de nível de bateria e essência líquida, ideal para vapers exigentes.",
+      "specs": {
+        "Modelo": "Nikbar 12000 Puffs",
+        "Teor de Nicotina": "5% (50mg)",
+        "Bateria": "650mAh recarregável USB-C",
+        "Capacidade de Líquido": "18 ml"
+      },
+      "image": "/src/assets/images/nikbar_12000_1782928710124.jpg",
+      "images": [
+        "/src/assets/images/nikbar_12000_1782928710124.jpg"
+      ],
+      "nicotine": "5% (50mg)",
+      "battery": "650mAh",
+      "capacity": "18ml",
+      "reviews": [],
+      "featured": true
+    },
+    {
+      "id": "uwell-caliburn-g3",
+      "name": "Uwell Caliburn G3 Pod System",
+      "brand": "Uwell",
+      "category": "Pods recarregáveis",
+      "type": "Pod System",
+      "flavors": [
+        "Preto",
+        "Prata",
+        "Cinza Carbono"
+      ],
+      "price": 175.00,
+      "avgPrice": 178.00,
+      "minPrice": 160.00,
+      "maxPrice": 195.00,
+      "stock": {
+        "Preto": 5,
+        "Prata": 4,
+        "Cinza Carbono": 6
+      },
+      "description": "O Uwell Caliburn G3 é a mais nova evolução da série de pods mais elogiada do mundo. Possui tela OLED informativa, bateria de maior autonomia e cartuchos com tecnologia Pro-FOCS antívazamento de sabor inigualável.",
+      "specs": {
+        "Modelo": "Caliburn G3",
+        "Teor de Nicotina": "Compatível com Nic Salt e Freebase",
+        "Bateria": "900mAh (Recarregável USB-C)",
+        "Capacidade de Líquido": "2.5 ml",
+        "Potência Máxima": "25W"
+      },
+      "image": "/src/assets/images/uwell_caliburn_g3_1782928722496.jpg",
+      "images": [
+        "/src/assets/images/uwell_caliburn_g3_1782928722496.jpg"
+      ],
+      "battery": "900mAh",
+      "capacity": "2.5ml",
+      "reviews": [],
+      "featured": true
+    },
+    {
+      "id": "smok-nord-5-kit",
+      "name": "Smok Nord 5 Pod Mod",
+      "brand": "Smok",
+      "category": "Pods recarregáveis",
+      "type": "Pod Mod",
+      "flavors": [
+        "Leather Black",
+        "Leather Brown",
+        "Blue Gradient"
+      ],
+      "price": 220.00,
+      "avgPrice": 225.00,
+      "minPrice": 199.90,
+      "maxPrice": 245.00,
+      "stock": {
+        "Leather Black": 8,
+        "Leather Brown": 4,
+        "Blue Gradient": 5
+      },
+      "description": "O Smok Nord 5 é uma potência em forma compacta. Com bateria massiva de 2000mAh e controle de fluxo de ar de dupla entrada, este pod mod é perfeito para quem busca sabor marcante e nuvens intensas de vapor.",
+      "specs": {
+        "Modelo": "Nord 5 Kit",
+        "Teor de Nicotina": "Recomendado para Freebase ou Nic Salt de baixo teor",
+        "Bateria": "2000mAh (Recarregável via USB-C)",
+        "Capacidade de Líquido": "5.0 ml",
+        "Potência Máxima": "80W"
+      },
+      "image": "/src/assets/images/smok_nord_5_1782928739393.jpg",
+      "images": [
+        "/src/assets/images/smok_nord_5_1782928739393.jpg"
+      ],
+      "battery": "2000mAh",
+      "capacity": "5.0ml",
+      "reviews": [],
+      "featured": false
+    },
+    {
+      "id": "geekvape-s100-aegis-solo-2",
+      "name": "GeekVape S100 Aegis Solo 2 Kit",
+      "brand": "GeekVape",
+      "category": "Pods recarregáveis",
+      "type": "Vape Mod",
+      "flavors": [
+        "Classic Black",
+        "Silver",
+        "Navy Blue"
+      ],
+      "price": 349.90,
+      "avgPrice": 355.00,
+      "minPrice": 320.00,
+      "maxPrice": 389.00,
+      "stock": {
+        "Classic Black": 3,
+        "Silver": 2,
+        "Navy Blue": 4
+      },
+      "description": "A linha Aegis é sinônimo de extrema robustez. O Aegis Solo 2 (S100) traz a tecnologia Tri-Proof de grau de proteção IP68 à prova d'água, choque e poeira, alimentado por bateria externa para potência profissional constante.",
+      "specs": {
+        "Modelo": "Aegis Solo 2 / S100",
+        "Teor de Nicotina": "Exclusivo para e-liquids Freebase",
+        "Bateria": "1x Bateria 18650 (Vendido Separadamente)",
+        "Capacidade de Líquido": "5.5 ml",
+        "Proteção": "Classificação IP68 à prova d'água/poeira"
+      },
+      "image": "/src/assets/images/geekvape_aegis_1782928751580.jpg",
+      "images": [
+        "/src/assets/images/geekvape_aegis_1782928751580.jpg"
+      ],
+      "battery": "1x 18650",
+      "capacity": "5.5ml",
+      "reviews": [],
+      "featured": true
+    },
+    {
+      "id": "ignite-v100",
+      "name": "Ignite V100 (10000 Puffs) Disposable Pod",
+      "brand": "Ignite",
+      "category": "Pods descartáveis",
+      "type": "Descartável",
+      "puffs": 10000,
+      "flavors": [
+        "Watermelon Bubblegum",
+        "Banana Ice",
+        "Blueberry Mint",
+        "Grape Ice",
+        "Watermelon Ice",
+        "Blue Razz Ice"
+      ],
+      "price": 79.9,
+      "avgPrice": 82.0,
+      "minPrice": 74.90,
+      "maxPrice": 89.90,
+      "stock": {
+        "Watermelon Bubblegum": 12,
+        "Banana Ice": 8,
+        "Blueberry Mint": 15,
+        "Grape Ice": 20,
+        "Watermelon Ice": 18,
+        "Blue Razz Ice": 11
+      },
+      "description": "O Ignite V100 (10000 Puffs) traz durabilidade absurda e fluxo de ar ajustável com display inteligente, mantendo a clássica explosão de sabores gelados da Ignite.",
+      "specs": {
+        "Modelo": "Ignite V100",
+        "Teor de Nicotina": "5% (50mg)",
+        "Capacidade de Líquido": "14 ml",
+        "Bateria": "600mAh recarregável via USB-C"
+      },
+      "image": "/src/assets/images/ignite_v100_official_1782929960982.jpg",
+      "images": [
+        "/src/assets/images/ignite_v100_official_1782929960982.jpg"
+      ],
+      "nicotine": "5% (50mg)",
+      "battery": "600mAh (Recarregável)",
+      "capacity": "14ml",
+      "reviews": [],
+      "featured": false
+    },
+    {
+      "id": "ignite-v50",
+      "name": "Ignite V50 / V50000 Disposable Pod (5000 Puffs)",
+      "brand": "Ignite",
+      "category": "Pods descartáveis",
+      "type": "Descartável",
+      "puffs": 5000,
+      "flavors": [
+        "Strawberry Mango",
+        "Icy Mint",
+        "Peach Raspberry",
+        "Watermelon Ice",
+        "Blueberry Ice",
+        "Grape Ice"
+      ],
+      "price": 54.9,
+      "avgPrice": 58.0,
+      "minPrice": 49.90,
+      "maxPrice": 65.00,
+      "stock": {
+        "Strawberry Mango": 18,
+        "Icy Mint": 14,
+        "Peach Raspberry": 10,
+        "Watermelon Ice": 22,
+        "Blueberry Ice": 15,
+        "Grape Ice": 13
+      },
+      "description": "O Ignite V50 (5000 Puffs - também procurado como 50000 Puffs) é um dos modelos mais clássicos e amados da marca, aliando design ultra-compacto, bateria recarregável e os sabores premium característicos da Ignite.",
+      "specs": {
+        "Modelo": "Ignite V50",
+        "Teor de Nicotina": "5% (50mg)",
+        "Capacidade de Líquido": "12 ml",
+        "Bateria": "500mAh recarregável via USB-C"
+      },
+      "image": "/src/assets/images/ignite_v50_official_1782929947657.jpg",
+      "images": [
+        "/src/assets/images/ignite_v50_official_1782929947657.jpg"
+      ],
+      "nicotine": "5% (50mg)",
+      "battery": "500mAh (Recarregável)",
+      "capacity": "12ml",
+      "reviews": [],
+      "featured": false
+    }
+  ],
+  "brands": [
+    {
+      "id": "ignite",
+      "name": "Ignite",
+      "featured": true
+    },
+    {
+      "id": "elfbar",
+      "name": "Elf Bar",
+      "featured": true
+    },
+    {
+      "id": "lostmary",
+      "name": "Lost Mary",
+      "featured": true
+    },
+    {
+      "id": "nikbar",
+      "name": "Nikbar",
+      "featured": false
+    },
+    {
+      "id": "oxbar",
+      "name": "Oxbar",
+      "featured": true
+    },
+    {
+      "id": "lifepod",
+      "name": "Life Pod",
+      "featured": true
+    },
+    {
+      "id": "vaporesso",
+      "name": "Vaporesso",
+      "featured": true
+    },
+    {
+      "id": "voopoo",
+      "name": "Voopoo",
+      "featured": true
+    },
+    {
+      "id": "uwell",
+      "name": "Uwell",
+      "featured": false
+    },
+    {
+      "id": "smok",
+      "name": "Smok",
+      "featured": false
+    },
+    {
+      "id": "geekvape",
+      "name": "GeekVape",
+      "featured": false
+    },
+    {
+      "id": "zomo",
+      "name": "Zomo",
+      "featured": false
+    },
+    {
+      "id": "blvk",
+      "name": "BLVK",
+      "featured": true
+    }
+  ],
+  "orders": [],
+  "clients": [],
+  "coupons": [
+    {
+      "code": "BEMVINDO",
+      "discountType": "percentage",
+      "discountValue": 10,
+      "minOrderValue": 100,
+      "active": true
+    },
+    {
+      "code": "MIX15",
+      "discountType": "fixed",
+      "discountValue": 15,
+      "minOrderValue": 150,
+      "active": true
+    }
+  ],
+  "banners": [
+    {
+      "id": "b1",
+      "title": "Mix Vapor Tabacaria",
+      "subtitle": "As melhores marcas de Pods e Vapes de Sinop e Região!",
+      "imageUrl": "/src/assets/images/ignite_v150_official_1782929932709.jpg",
+      "active": true
+    }
+  ],
+  "scraperLogs": [
+    {
+      "id": "log1",
+      "timestamp": "2026-07-01T08:00:00Z",
+      "productsChecked": 10,
+      "productsUpdated": 3,
+      "productsAdded": 0,
+      "details": "Pesquisa automática executada em Sinop MT e portais de Tabacaria online. Os preços de Ignite V15000 e Oxbar foram recalculados gerando as médias atuais brasileiras."
+    }
+  ]
+}
